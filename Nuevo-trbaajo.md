@@ -1,0 +1,1 @@
+ChatGPT entregó lo siguiente pero tengo la duda de si realmente sirve o me esta cargando la data mucho
